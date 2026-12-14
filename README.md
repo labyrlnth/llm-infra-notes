@@ -33,6 +33,10 @@ I focus on **how systems behave, scale, fail, and trade off resources**, rather 
 - `notes/`: Concise takeaways, comparisons, and personal reflections—often drafted with AI assistance and edited with my own feedback and pushback.
 - `labs/` *(optional supplements)*: Small scripts, prototypes, or experiments built to test a mechanism or verify an engineering trade-off.
 
+## Notes
+
+- [Day 0: Interviewing Myself on Agent Implementation](notes/2026-12-14-day-0-agent-implementation-interview.md) — where enterprise control-plane intuition transfers to agent loops, context, memory, tools, and eval, and where it does not. Depth: concept map, not hands-on yet.
+
 ## Note
 
 This is a living personal log—earlier takeaways may be revised as my understanding deepens. Everything here reflects public materials and personal exploration, with no internal company details or sensitive information.
