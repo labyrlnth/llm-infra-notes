@@ -35,7 +35,8 @@ I focus on **how systems behave, scale, fail, and trade off resources**, rather 
 
 ## Notes
 
-- [Day 0: Interviewing Myself on Agent Implementation](notes/2026-12-14-day-0-agent-implementation-interview.md) — where enterprise control-plane intuition transfers to agent loops, context, memory, tools, and eval, and where it does not. Depth: concept map, not hands-on yet.
+- `[Big-picture map · Skimmed]` [Deep Dive into LLMs like ChatGPT — High-Level Stack, Lifecycle & Intuition](notes/2026-12-14-karpathy-llm-deep-dive-mental-map.md) — high-level LM stack, next-token loop, and Pre-training → SFT (imitation) → RL (exploration) mental map.
+- `[Agent runtime · Concept]` [Day 0: Interviewing Myself on Agent Implementation](notes/2026-12-14-day-0-agent-implementation-interview.md) — where enterprise control-plane intuition transfers to agent loops, context, memory, tools, and eval, and where it does not.
 
 ## Note
 
