@@ -36,6 +36,7 @@ I focus on **how systems behave, scale, fail, and trade off resources**, rather 
 
 ## Notes
 
+- `[Big-picture map · Skimmed]` [makemore Part 1 — Bigram Lookup vs. Neural Net & Expressiveness](notes/2026-12-14-karpathy-makemore-part-1-bigram.md) — bigram counting/lookup vs. single-layer neural net alignment, combinatorial blowup vs. gradient-based expressiveness, and an honest boundary on ML intuition.
 - `[Big-picture map · Skimmed]` [Deep Dive into LLMs like ChatGPT — High-Level Stack, Lifecycle & Intuition](notes/2026-12-14-karpathy-llm-deep-dive-mental-map.md) — high-level LM stack, next-token loop, and Pre-training → SFT (imitation) → RL (exploration) mental map.
 - `[Agent runtime · Concept]` [Day 0: Interviewing Myself on Agent Implementation](notes/2026-12-14-day-0-agent-implementation-interview.md) — where enterprise control-plane intuition transfers to agent loops, context, memory, tools, and eval, and where it does not.
 
