@@ -30,6 +30,7 @@ I focus on **how systems behave, scale, fail, and trade off resources**, rather 
 ## How This Repo Is Structured
 
 - `README.md`: The backbone—why I'm keeping this log, how I frame problems, and what I'm focusing on.
+- [`BRAIN_DUMP.md`](BRAIN_DUMP.md): A living snapshot of my current learning state—knowns, unknowns, and context for AI agents advising what to explore next.
 - `notes/`: Concise takeaways, comparisons, and personal reflections—often drafted with AI assistance and edited with my own feedback and pushback.
 - `labs/` *(optional supplements)*: Small scripts, prototypes, or experiments built to test a mechanism or verify an engineering trade-off.
 
