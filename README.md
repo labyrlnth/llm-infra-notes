@@ -36,6 +36,7 @@ I focus on **how systems behave, scale, fail, and trade off resources**, rather 
 
 ## Notes
 
+- `[Agent runtime · Lab]` [Lab 1: Watching a Hand-Rolled Coding Agent Fix a Token Bucket — Live Exchange, Failure Modes & Trade-Offs](notes/2026-12-14-lab-1-minimal-coding-agent-loop.md) · [code & trace](labs/01-minimal-coding-agent/) — zero-dependency Gemini coding-agent loop, real 12-step wire exchange, transient 503 retries, `thoughtSignature` mechanics, constrained tool calling, and loop-detector/verifier trade-offs.
 - `[Agent runtime · Skimmed]` [PageIndex & Hierarchical Tree Search — Systems Trade-offs in Agentic RAG](notes/2026-12-14-pageindex-hierarchical-tree-search-rag.md) — why tree-structured agentic search works now, index-time GIGO, breadth-vs-depth latency/context trade-offs, and hybrid production placement.
 - `[Big-picture map · Skimmed]` [makemore Part 1 — Bigram Lookup vs. Neural Net & Expressiveness](notes/2026-12-14-karpathy-makemore-part-1-bigram.md) — bigram counting/lookup vs. single-layer neural net alignment, combinatorial blowup vs. gradient-based expressiveness, and an honest boundary on ML intuition.
 - `[Big-picture map · Skimmed]` [Deep Dive into LLMs like ChatGPT — High-Level Stack, Lifecycle & Intuition](notes/2026-12-14-karpathy-llm-deep-dive-mental-map.md) — high-level LM stack, next-token loop, and Pre-training → SFT (imitation) → RL (exploration) mental map.

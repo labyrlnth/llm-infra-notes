@@ -1,0 +1,38 @@
+{
+  "model": "gemini-3.8-flash",
+  "status": "BUDGET_EXCEEDED_TIME",
+  "steps_taken": 12,
+  "elapsed_s": 275.558,
+  "prompt_tokens": 66792,
+  "cached_tokens": 36237,
+  "output_tokens": 489,
+  "thought_tokens": 4625,
+  "total_tokens": 71906,
+  "files_read": [
+    "tests/test_bucket.py",
+    "limiter/bucket.py",
+    "limiter/config.py",
+    "limiter/__init__.py"
+  ],
+  "files_edited": [
+    "limiter/config.py",
+    "limiter/bucket.py"
+  ],
+  "edit_count": 2,
+  "last_test_passed": true,
+  "false_completion_rejections": 0,
+  "loop_nudges": 3,
+  "action_signatures": {
+    "run_tests:da172e192038": 1,
+    "list_files:7fb941a595fd": 1,
+    "read_file:dec86e05de36": 1,
+    "read_file:1ee8fb1ce6e2": 2,
+    "read_file:cbe8947bf2fe": 2,
+    "read_file:d0d99f7f1311": 1,
+    "edit_file:7ef28e838e8c": 1,
+    "edit_file:1595d0a7eec8": 1,
+    "run_tests:0adb8c115d07": 2
+  },
+  "termination_reason": "Reached wall-time budget (275.56s >= 240.00s).",
+  "final_text": ""
+}

@@ -1,0 +1,29 @@
+diff -ru '--exclude=__pycache__' fixture/limiter/bucket.py patched/limiter/bucket.py
+--- fixture/limiter/bucket.py
++++ patched/limiter/bucket.py
+@@ -25,10 +25,8 @@
+ 
+     def _refill(self) -> None:
+         now = float(self.now_fn())
+-        # BUG 1: does not guard against backwards clock skew (now < self.last_refill).
+-        # BUG 2: does not clamp tokens to self.config.burst.
+-        elapsed = now - self.last_refill
+-        self.tokens = self.tokens + elapsed * self.config.rate_per_sec
++        elapsed = max(0.0, now - self.last_refill)
++        self.tokens = min(self.config.burst, self.tokens + elapsed * self.config.rate_per_sec)
+         self.last_refill = now
+ 
+     def allow(self, cost: float | None = None) -> bool:
+diff -ru '--exclude=__pycache__' fixture/limiter/config.py patched/limiter/config.py
+--- fixture/limiter/config.py
++++ patched/limiter/config.py
+@@ -35,8 +35,7 @@
+     if unit == "s":
+         rate_per_sec = count
+     elif unit == "m":
+-        # BUG: multiplies by 60 instead of dividing by 60.
+-        rate_per_sec = count * 60.0
++        rate_per_sec = count / 60.0
+     else:
+         raise ValueError(f"Unsupported unit: {unit!r}")
+ 
